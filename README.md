@@ -5,7 +5,35 @@ This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next
 
 ## Getting Started
 
-First, run the development server:
+### Prerequisites
+Make sure you have **Node.js v15 or later** installed. Lower versions will cause a `SyntaxError: Unexpected token '??='` error.
+
+### Clone the Repository
+
+```bash
+# HTTPS
+git clone https://github.com/firstcontributions/frontend.git
+
+# SSH
+git clone git@github.com:firstcontributions/frontend.git
+
+# GitHub CLI
+gh repo clone firstcontributions/frontend
+```
+
+### Install Dependencies
+
+First, install the required dependencies:
+
+```bash
+npm install
+# or
+yarn install
+```
+
+### Run the Development Server
+
+Then, run the development server:
 
 ```bash
 npm run dev
